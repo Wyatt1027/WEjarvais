@@ -6,3 +6,4 @@
 *.zip
 memory.json
 __pycache__/
+en_GB-alan-medium.onnx.json
