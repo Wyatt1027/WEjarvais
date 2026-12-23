@@ -1,0 +1,8 @@
+*.onnx
+*.bin
+*.wav
+*.mp4
+*.pdf
+*.zip
+memory.json
+__pycache__/
